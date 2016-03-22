@@ -1,3 +1,5 @@
+In order to prove the feasability of this project we created a prototype using a popular open-source hardware platform, the Arduino. Since we wanted the device to be as small as possible, we created. 
+
 The hardware consists of
 
 ID-12LA RFID reader from ID Innovations (ordered from Sparkfun Electronics)
